@@ -2,7 +2,7 @@
   description = "Pure Nix flake utility functions";
 
   # Externally extensible flake systems. See <https://github.com/nix-systems/nix-systems>.
-  inputs.systems.url = "github:nix-systems/default";
+  inputs.systems.url = "github:meta-introspector/default?ref=feature/CRQ-016-nixify";
 
   outputs = { self, systems }: {
     lib = import ./lib.nix {

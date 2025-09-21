@@ -1,7 +1,7 @@
 {
   description = "Flake utils demo";
 
-  inputs.flake-utils.url = "github:numtide/flake-utils";
+  inputs.flake-utils.url = "github:meta-introspector/flake-utils?ref=feature/CRQ-016-nixify";
 
   outputs = { self, nixpkgs, flake-utils }:
     flake-utils.lib.simpleFlake {
